@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Yordamchi</title>
+<style>
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+#chat{
+width:400px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+input{
+width:70%;
+padding:10px;
+}
+
+button{
+padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>AI Yordamchi</h1>
+
+<div id="chat">
+<div id="messages"></div>
+
+<input id="question" placeholder="Savol yozing...">
+<button onclick="askAI()">Yuborish</button>
+</div>
+
+<script>
+function askAI(){
+
+let question = document.getElementById("question").value
+let messages = document.getElementById("messages")
+
+messages.innerHTML += "<p><b>Siz:</b> "+question+"</p>"
+
+messages.innerHTML += "<p><b>AI:</b> Hozircha demo javob 🙂</p>"
+
+}
+</script>
+
+</body>
+</html>
